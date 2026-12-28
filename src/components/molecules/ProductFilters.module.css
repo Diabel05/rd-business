@@ -1,0 +1,47 @@
+.filters {
+  display: flex;
+  gap: 0.55rem;
+  margin-bottom: 1.4rem;
+  padding: 0.15rem 0 0.55rem;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: none;
+}
+
+.filters::-webkit-scrollbar {
+  display: none;
+}
+
+.filter {
+  flex: 0 0 auto;
+  min-height: 40px;
+  padding: 0 1rem;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-muted);
+  font-size: 0.72rem;
+  transition:
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.filter:hover {
+  border-color: var(--color-ink);
+  color: var(--color-ink);
+}
+
+.filter[aria-pressed="true"] {
+  border-color: var(--color-ink);
+  background: var(--color-ink);
+  color: var(--color-surface);
+}
+
+@media (max-width: 640px) {
+  .filters {
+    margin-right: -1.2rem;
+    margin-bottom: 1.15rem;
+    padding-right: 1.2rem;
+  }
+}

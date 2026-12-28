@@ -1,0 +1,164 @@
+.card {
+  min-width: 0;
+}
+
+.visual {
+  position: relative;
+  aspect-ratio: 4 / 4.8;
+  overflow: hidden;
+  background: var(--color-beige);
+}
+
+.productImage {
+  object-fit: cover;
+  transition: transform 650ms cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+.card:hover .productImage {
+  transform: scale(1.055);
+}
+
+.badge {
+  position: absolute;
+  z-index: 2;
+  top: 0.85rem;
+  left: 0.85rem;
+  padding: 0.45rem 0.7rem;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.quickAdd {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  left: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding: 0 1rem;
+  background: rgba(23, 22, 20, 0.95);
+  color: white;
+  font-size: 0.72rem;
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity var(--transition-fast),
+    transform var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.quickAdd:hover {
+  background: #38332c;
+}
+
+.quickAdd span {
+  color: var(--color-accent);
+  font-size: 1.15rem;
+}
+
+.card:hover .quickAdd,
+.quickAdd:focus-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.details {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 1rem;
+}
+
+.brand {
+  margin-bottom: 0.35rem;
+  color: var(--color-muted);
+  font-size: 0.58rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.productCopy h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.2vw, 1.65rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.family {
+  margin-top: 0.3rem;
+  color: var(--color-accent);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+}
+
+.price {
+  flex: 0 0 auto;
+  padding-top: 1.2rem;
+  font-size: 0.78rem;
+}
+
+.description {
+  max-width: 360px;
+  min-height: 2.8em;
+  margin-top: 0.75rem;
+  color: var(--color-muted);
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.9rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--color-line);
+  color: var(--color-muted);
+  font-size: 0.61rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+@media (hover: none) {
+  .quickAdd {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .visual {
+    aspect-ratio: 4 / 5;
+  }
+
+  .quickAdd {
+    right: 0.55rem;
+    bottom: 0.55rem;
+    left: 0.55rem;
+    min-height: 45px;
+    padding-inline: 0.75rem;
+    font-size: 0.68rem;
+  }
+
+  .details {
+    gap: 0.45rem;
+    padding-top: 0.8rem;
+  }
+
+  .productCopy h3 {
+    font-size: 1.3rem;
+  }
+
+  .description {
+    min-height: 0;
+    margin-top: 0.6rem;
+    font-size: 0.84rem;
+  }
+}

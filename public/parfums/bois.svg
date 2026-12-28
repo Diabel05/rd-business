@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750">
+  <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#bfae91"/><stop offset="1" stop-color="#6e5c43"/></linearGradient></defs>
+  <rect width="600" height="750" fill="url(#b)"/>
+  <path d="M0 620Q180 520 600 610V750H0Z" fill="#554735" opacity=".35"/>
+  <ellipse cx="300" cy="650" rx="170" ry="30" fill="#33291d" opacity=".28"/>
+  <rect x="238" y="225" width="124" height="78" rx="14" fill="#37291e"/>
+  <rect x="205" y="290" width="190" height="330" rx="22" fill="#8f795c" stroke="#50412f" stroke-width="5"/>
+  <rect x="222" y="315" width="156" height="280" rx="10" fill="#a99470"/>
+  <rect x="252" y="385" width="96" height="120" rx="3" fill="#d5c6a9"/>
+  <text x="300" y="425" text-anchor="middle" font-family="Georgia" font-size="28" fill="#604a32">RD</text>
+  <text x="300" y="458" text-anchor="middle" font-family="Arial" font-size="13" letter-spacing="4" fill="#4a3b2b">BOIS</text>
+  <text x="300" y="480" text-anchor="middle" font-family="Arial" font-size="10" letter-spacing="2" fill="#4a3b2b">DE MINUIT</text>
+</svg>

@@ -1,0 +1,520 @@
+.hero,
+.collection,
+.story,
+.invitation,
+.footer {
+  width: min(100%, var(--content-width));
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 6.5vw, 6rem);
+}
+
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  min-height: min(690px, calc(100svh - 78px));
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+.heroCopy {
+  position: relative;
+  z-index: 1;
+  padding: 2rem 0 2rem 3vw;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1.25rem;
+  color: var(--color-accent);
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.eyebrow span {
+  width: 2rem;
+  height: 1px;
+  background: currentColor;
+}
+
+.hero h1,
+.sectionHeading h2,
+.story h2,
+.invitation h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+.hero h1 {
+  font-size: clamp(3.2rem, 6vw, 6.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+}
+
+.heroText {
+  max-width: 370px;
+  margin-top: 1.65rem;
+  color: var(--color-muted);
+  font-family: var(--font-display);
+  font-size: 1.06rem;
+  line-height: 1.75;
+}
+
+.primaryLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  min-height: 52px;
+  margin-top: 2rem;
+  padding: 0 1.2rem;
+  border: 1px solid var(--color-ink);
+  color: var(--color-ink);
+  font-size: 0.75rem;
+  transition: color var(--transition-fast), background var(--transition-fast);
+}
+
+.primaryLink:hover {
+  color: var(--color-surface);
+  background: var(--color-ink);
+}
+
+.primaryLink span,
+.textLink span,
+.footerContact span {
+  color: var(--color-accent);
+  font-size: 1rem;
+  transition: transform var(--transition-fast);
+}
+
+.primaryLink:hover span,
+.textLink:hover span,
+.footerContact:hover span {
+  transform: translate(2px, -2px);
+}
+
+.heroNote {
+  margin-top: 2rem;
+  color: var(--color-muted);
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.heroVisual {
+  position: relative;
+  min-height: 540px;
+  height: min(60vw, 630px);
+  max-height: 70vh;
+  overflow: hidden;
+  background: var(--color-beige);
+}
+
+.heroImage,
+.storyImage {
+  object-fit: cover;
+}
+
+.heroImage {
+  object-position: center 54%;
+  animation: image-arrive 900ms ease both;
+}
+
+.imageIndex {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  color: white;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.4);
+}
+
+.imageCaption {
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  color: white;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-style: italic;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
+}
+
+.heroVertical {
+  position: absolute;
+  right: 1.15rem;
+  bottom: 4.6rem;
+  color: var(--color-muted);
+  font-size: 0.58rem;
+  letter-spacing: 0.18em;
+  writing-mode: vertical-rl;
+}
+
+.signature {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.75rem, 3vw, 2.5rem);
+  min-height: 76px;
+  border-block: 1px solid var(--color-line);
+  color: var(--color-muted);
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.signatureMark {
+  color: var(--color-accent);
+  font-size: 0.7rem;
+}
+
+.collection {
+  padding-top: clamp(4.5rem, 8vw, 7rem);
+  padding-bottom: clamp(4rem, 7vw, 6rem);
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.sectionHeading .eyebrow {
+  margin-bottom: 0.65rem;
+}
+
+.sectionHeading h2 {
+  font-size: clamp(2.6rem, 5vw, 4rem);
+  letter-spacing: -0.045em;
+}
+
+.sectionIntro {
+  max-width: 280px;
+  margin-bottom: 0.55rem;
+  color: var(--color-muted);
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.collectionFootnote {
+  margin-top: 1.7rem;
+  color: var(--color-muted);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.story {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: clamp(3rem, 8vw, 8rem);
+  padding-top: clamp(3rem, 6vw, 5rem);
+  padding-bottom: clamp(4rem, 8vw, 7rem);
+  background: var(--color-beige);
+}
+
+.storyVisual {
+  position: relative;
+  min-height: 480px;
+  height: min(53vw, 600px);
+  overflow: hidden;
+  background: #d3c4b5;
+}
+
+.storyImage {
+  object-position: center;
+}
+
+.storySeal {
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  display: grid;
+  width: 56px;
+  height: 56px;
+  place-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  color: white;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  line-height: 1.05;
+  text-align: center;
+}
+
+.storyCopy {
+  max-width: 410px;
+}
+
+.storyCopy .eyebrow {
+  margin-bottom: 1.4rem;
+}
+
+.story h2 {
+  font-size: clamp(3rem, 5.3vw, 5.2rem);
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+}
+
+.story h2 em {
+  color: #806d52;
+  font-weight: 400;
+}
+
+.storyCopy > p:not(.eyebrow) {
+  max-width: 360px;
+  margin-top: 1.5rem;
+  color: #625e58;
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 1.7rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--color-accent);
+  font-size: 0.75rem;
+}
+
+.invitation {
+  padding-top: clamp(4.5rem, 8vw, 7rem);
+  padding-bottom: clamp(4.5rem, 8vw, 7rem);
+  text-align: center;
+}
+
+.invitation .eyebrow {
+  justify-content: center;
+}
+
+.invitation h2 {
+  font-size: clamp(2.7rem, 6vw, 5.6rem);
+  line-height: 1.03;
+  letter-spacing: -0.05em;
+}
+
+.invitation .primaryLink {
+  margin-top: 1.8rem;
+}
+
+.footer {
+  padding-top: 2.5rem;
+  padding-bottom: 1.2rem;
+  border-top: 1px solid var(--color-line);
+}
+
+.footerTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-bottom: 2.5rem;
+}
+
+.footerBrand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+}
+
+.footerBrand span {
+  font-family: var(--font-body);
+  font-size: 0.61rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+}
+
+.footerTop > p {
+  color: var(--color-muted);
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+.footerContact {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.75rem;
+}
+
+.footerBottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-line);
+  color: var(--color-muted);
+  font-size: 0.63rem;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@keyframes image-arrive {
+  from {
+    opacity: 0;
+    transform: scale(1.035);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero,
+  .collection,
+  .story,
+  .invitation,
+  .footer {
+    padding-inline: 1.2rem;
+  }
+
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: auto;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .heroCopy {
+    padding: 1.1rem 0 1.65rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.4rem, 14vw, 5rem);
+  }
+
+  .heroText {
+    max-width: 340px;
+    margin-top: 1.15rem;
+    font-size: 1rem;
+  }
+
+  .primaryLink {
+    min-height: 50px;
+    margin-top: 1.45rem;
+  }
+
+  .heroNote,
+  .heroVertical {
+    display: none;
+  }
+
+  .heroVisual {
+    min-height: 350px;
+    height: 105vw;
+    max-height: 510px;
+  }
+
+  .signature {
+    min-height: 66px;
+    gap: 0.65rem;
+    font-size: 0.72rem;
+  }
+
+  .signature span:last-child {
+    display: none;
+  }
+
+  .sectionHeading {
+    display: block;
+    margin-bottom: 1.25rem;
+  }
+
+  .sectionHeading h2 {
+    font-size: 3rem;
+  }
+
+  .sectionIntro {
+    margin-top: 0.6rem;
+  }
+
+  .collection {
+    padding-top: 4rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .story {
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+    padding-top: 2.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .storyVisual {
+    min-height: 360px;
+    height: 105vw;
+    max-height: 480px;
+  }
+
+  .story h2 {
+    font-size: clamp(3.25rem, 13vw, 4.5rem);
+  }
+
+  .invitation {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  .invitation h2 {
+    font-size: clamp(2.65rem, 11vw, 4rem);
+  }
+
+  .footer {
+    padding-top: 2rem;
+    padding-bottom: 1.25rem;
+  }
+
+  .footerTop {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 1.15rem;
+    padding-bottom: 1.7rem;
+  }
+
+  .footerTop > p {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .footerContact {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .footerBottom {
+    flex-wrap: wrap;
+    font-size: 0.6rem;
+  }
+
+  .footerBottom > span:last-child {
+    display: none;
+  }
+}
